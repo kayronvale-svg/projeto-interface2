@@ -1,0 +1,132 @@
+/* REQUISITO: Estilos personalizados e uso das cores idênticas do Logotipo Frutiger Aero */
+:root {
+    --aero-blue: #00b4d8;
+    --aero-green: #38b000;
+    --aero-dark: #0077b6;
+    --glass-bg: rgba(255, 255, 255, 0.45);
+    --glass-border: rgba(255, 255, 255, 0.6);
+}
+
+/* Fundo do site baseado na logo orgânica (Verde e Azul claro) */
+body {
+    background: linear-gradient(135deg, #e0f2fe 0%, #ccfbf1 50%, #f0fdf4 100%);
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    scroll-behavior: smooth;
+    color: #0f172a;
+}
+
+/* Painéis de Vidro (Efeito Aero Glassmorphism) */
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px 0 rgba(0, 180, 216, 0.15);
+}
+
+/* Menu Customizado Translúcido */
+.navbar-aero {
+    background: rgba(0, 119, 182, 0.75);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Separadores de seção em degradê */
+.divider-custom {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--aero-blue), var(--aero-green));
+    border-radius: 2px;
+}
+
+/* Botões com efeito Glossy de Gel Tridimensional */
+.btn-aero {
+    background: linear-gradient(to bottom, #00f5d4 0%, #00b4d8 100%);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3), inset 0 2px 4px rgba(255, 255, 255, 0.6);
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-aero:hover {
+    background: linear-gradient(to bottom, #38b000 0%, #70e000 100%);
+    color: #ffffff;
+    box-shadow: 0 6px 20px rgba(56, 176, 0, 0.4);
+    transform: scale(1.03);
+}
+
+/* Altura fixa do Carrossel do Cabeçalho */
+.carousel-item-hero {
+    height: 50vh;
+    min-height: 380px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.aero-caption {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--glass-border);
+}
+
+.max-w-caption {
+    max-width: 500px;
+    left: 8% !important;
+    bottom: 12% !important;
+}
+
+/* Cards com efeitos dinâmicos ao passar o mouse */
+.product-card {
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 180, 216, 0.25) !important;
+}
+
+.product-card img {
+    border-bottom: 3px solid var(--aero-blue);
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-team-top {
+    border-top: 5px solid var(--aero-blue) !important;
+    border-radius: 16px !important;
+}
+
+/* Ajustes visuais nos Acordeons */
+.accordion-item {
+    background: rgba(255, 255, 255, 0.6) !important;
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.accordion-button:not(.collapsed) {
+    background: linear-gradient(90deg, rgba(0, 180, 216, 0.15), rgba(56, 176, 0, 0.15)) !important;
+    color: #00567a !important;
+}
+
+/* Rodapé */
+.bg-custom-dark {
+    background: linear-gradient(135deg, #00567a 0%, #0077b6 100%) !important;
+}
+
+.social-icon {
+    transition: all 0.2s ease;
+}
+
+.social-icon:hover {
+    color: #00f5d4 !important;
+    display: inline-block;
+    transform: translateY(-3px);
+}
